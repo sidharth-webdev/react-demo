@@ -22,7 +22,7 @@ export function MouseEvents(){
 
     return(
         <div className="container-fluid">
-             <div className="row mt-4"> 
+             <div className="row mt-4">   
                 <div className="col-1">   
                     {
                         mobileImages.map(item=>
