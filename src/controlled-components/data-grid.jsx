@@ -42,7 +42,7 @@ export function DataGrid(props){
                              }
                              <td>
                                  <button className="btn btn-warning bi bi-pen-fill"></button>
-                                 <button className="btn btn-danger bi bi-trash ms-2"></button>
+                                 <button className="btn btn-danger bi bi-trash ms-2"></button>  
                              </td>
                          </tr>
                      )
@@ -60,7 +60,7 @@ export function DataGrid(props){
              <div className="d-flex">
                  {
                      props.data.map(record=>
-                         <div key={record} className="card m-2 p-2">      
+                         <div key={record} className="card m-2 p-2">       
                              <div className="card-header">
                                  { record[Object.keys(record)[0]] }
                              </div>
